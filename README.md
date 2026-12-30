@@ -28,4 +28,4 @@ All dimensions are integer multiples of the cut width `u`.
 
 ![16 silhouette variations](silhouettes/overview.png)
 
-© HNBN. All rights reserved.
+© HNBN9. All rights reserved.
