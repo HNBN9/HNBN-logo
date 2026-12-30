@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="png/hnbn-pop.png" width="600" alt="HNBN logo in 16 silhouettes, pop art style">
+</p>
+
 # HNBN
 
 <picture>
