@@ -5,27 +5,27 @@
   <img src="svg/hnbn.svg" width="160" alt="HNBN">
 </picture>
 
-| 폴더 | 내용 |
+| Directory | Contents |
 |---|---|
-| `svg/` | 기본형, 소형 (검정, 흰색) |
-| `png/` | 투명 배경, 단색 배경, 프로필 |
-| `silhouettes/` | 실루엣 16종 |
-| `guide/` | 치수 가이드 |
+| `svg/` | Standard and compact versions (black and white) |
+| `png/` | Transparent backgrounds, solid backgrounds, and profile images |
+| `silhouettes/` | 16 silhouette variations |
+| `guide/` | Dimension guides |
 
-## 치수
+## Dimensions
 
-모든 치수는 컷 폭 `u`의 정수배입니다.
+All dimensions are integer multiples of the cut width `u`.
 
-| | 전체 | 기둥 | 컷 | 반지름 |
+| | Overall Width | Column | Cut | Radius |
 |---|---|---|---|---|
-| 기본형 | 34u | 4u | 1u | 8u |
-| 소형 | 20u | 2u | 1u | 5u |
+| Standard | 34u | 4u | 1u | 8u |
+| Compact | 20u | 2u | 1u | 5u |
 
-- 기본형: 폭 20 mm 이상 (u = 0.6 mm이면 20.4 mm)
-- 소형: 폭 10~20 mm (u = 0.5 mm이면 10 mm)
+- Standard: Minimum width of 20 mm (20.4 mm at u = 0.6 mm)
+- Compact: Width of 10–20 mm (10 mm at u = 0.5 mm)
 
-## 실루엣
+## Silhouettes
 
-![실루엣 16종](silhouettes/overview.png)
+![16 silhouette variations](silhouettes/overview.png)
 
 © HNBN. All rights reserved.
